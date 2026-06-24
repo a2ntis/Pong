@@ -1,0 +1,17 @@
+{
+	"files.exclude": {
+		"**/.git": true,
+		"**/.svn": true,
+		"**/.hg": true,
+		"**/CVS": true,
+		"**/.DS_Store": true,
+		"**/*.o": true,
+		"**/*.exe": true,
+	},
+	"C_Cpp.default.includePath": [
+		"${workspaceFolder}/**",
+		"/opt/homebrew/include"
+	],
+	"C_Cpp.default.compilerPath": "/usr/bin/clang++",
+	"C_Cpp.default.intelliSenseMode": "macos-clang-x64"
+}
